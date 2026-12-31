@@ -174,3 +174,110 @@ button { font: inherit; }
   .section-heading h2 { font-size: 39px; }.film-info h3 { font-size: 21px; }.coming-content h2 { font-size: 37px; }.coming-seal { flex-basis: 80px; width: 80px; height: 80px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+
+/* =====================================
+   SABINA ORIGINALS — FAMILY DEDICATION
+===================================== */
+.finale-dedication {  position: relative;
+  padding: 105px 24px 110px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(190, 151, 91, .13), transparent 55%),
+    linear-gradient(180deg, #11100f 0%, #191613 100%);
+  color: #eee5d7;
+}
+
+.dedication-inner {
+  width: min(100%, 850px);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.dedication-ornament {
+  color: #c9a66b;
+  font-size: 30px;
+  margin-bottom: 22px;
+}
+
+.dedication-kicker {
+  color: #c9a66b;
+  font-size: 11px;
+  letter-spacing: .28em;
+  margin-bottom: 25px;
+}
+
+.dedication-title {
+  margin: 0;
+  color: #f3e8d5;
+  font-family: "Segoe Script", "Brush Script MT", cursive;
+  font-size: clamp(35px, 5vw, 57px);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.dedication-title span {
+  color: #d7b77e;
+}
+
+.dedication-divider {
+  color: #c9a66b;
+  font-size: 30px;
+  margin: 28px 0 35px;
+}
+
+.dedication-letter {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: left;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(18px, 2vw, 20px);
+  line-height: 1.9;
+  color: #e6ded2;
+}
+
+.dedication-letter p {
+  margin: 0 0 25px;
+}
+
+.dedication-final-words {
+  margin-top: 38px !important;
+  color: #e3c28d;
+  font-family: "Segoe Script", "Brush Script MT", cursive;
+  font-size: clamp(23px, 3vw, 29px);
+  line-height: 1.6;
+  text-align: center;
+}
+
+.dedication-signature {
+  margin: 45px 0 35px;
+  color: #cdbb9e;
+  font-family: "Segoe Script", "Brush Script MT", cursive;
+  font-size: 21px;
+  line-height: 1.8;
+}
+
+.dedication-signature strong {
+  display: block;
+  color: #e0bd82;
+  font-size: 29px;
+  font-weight: 500;
+}
+
+.dedication-back {
+  margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+  .finale-dedication {
+    padding: 75px 21px 85px;
+  }
+
+  .dedication-letter {
+    font-size: 18px;
+    line-height: 1.8;
+  }
+
+  .dedication-signature {
+    font-size: 19px;
+  }
+}
